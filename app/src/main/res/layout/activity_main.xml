@@ -35,8 +35,8 @@
             android:text="age :"
             android:gravity="bottom"/>
 
-        <CalendarView
-            android:id="@+id/calendarView"
+        <Spinner
+            android:id="@+id/spinner"
             android:layout_width="match_parent"
             android:layout_height="wrap_content" />
 
