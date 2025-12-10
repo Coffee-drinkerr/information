@@ -32,7 +32,7 @@ public class info extends AppCompatActivity {
 
 
         avi.setImageBitmap(bitmap);
-        tv.setText("your name is "+name+" your address is"+address+" you are a"+gender+" you are "+age+"years old");
+        tv.setText("your name is "+name+" your address is "+address+" you are a "+gender+" you are "+age+" years old");
 
     }
 }
